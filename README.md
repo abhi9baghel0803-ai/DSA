@@ -18,6 +18,7 @@ This repository contains my Data Structures and Algorithms practice programs wri
 ## 💻 Language Used
 
 - C++
+- java
 
 ## 🎯 Purpose
 
